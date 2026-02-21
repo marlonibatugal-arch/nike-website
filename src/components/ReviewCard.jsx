@@ -26,4 +26,4 @@ const ReviewCard = ({ imgURL, customerName, rating, feedback }) => {
   );
 };
 
-export default ReviewCard;
+export default ReviewCard
